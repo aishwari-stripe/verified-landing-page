@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploration B — Free State</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Exploration Nav -->
+    <nav class="exploration-nav">
+        <span class="nav-label">Explorations</span>
+        <a href="exploration-a-free.html">A. Unified</a>
+        <a href="exploration-b-free.html" class="active">B. Side-by-Side</a>
+        <a href="exploration-c-free.html">C. Tabbed</a>
+        <div class="state-toggle">
+            <a href="exploration-b-free.html" class="active">Free</a>
+            <a href="exploration-b-paid.html">Paid</a>
+        </div>
+    </nav>
+
+    <div class="page-shell">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <a class="sidebar-item">🏠 Home</a>
+            <a class="sidebar-item">💰 Balances</a>
+            <a class="sidebar-item">📊 Transactions</a>
+            <a class="sidebar-item">👥 Customers</a>
+            <div class="sidebar-section">Shortcuts</div>
+            <a class="sidebar-item">⚖️ Disputes</a>
+            <a class="sidebar-item">📋 Tax</a>
+            <a class="sidebar-item">📈 Reports</a>
+            <div class="sidebar-section">Products</div>
+            <a class="sidebar-item">🔗 Connect</a>
+            <a class="sidebar-item">💳 Payments</a>
+            <a class="sidebar-item">🧾 Billing</a>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="breadcrumb">Settings ›</div>
+            <h1 class="page-title">Business</h1>
+            <div class="page-tabs">
+                <a href="#">Account details</a>
+                <a href="#">Account status</a>
+                <a href="#" class="active">Verified</a>
+                <a href="#">Business details</a>
+                <a href="#">Bank accounts and currencies</a>
+            </div>
+
+            <!-- Verified Header -->
+            <div class="verified-header">
+                <div class="verified-gradient-bar"></div>
+                <div class="verified-header-content">
+                    <div class="verified-header-left">
+                        <div class="verified-avatar"><span>▶</span></div>
+                        <div>
+                            <div class="verified-name">
+                                Rumble <span class="badge-icon">✓</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="manage-plan">Learn more ↗</a>
+                </div>
+            </div>
+
+            <!-- Side-by-Side Plans -->
+            <h3 class="section-title" style="margin-bottom: 16px;">Choose your plan</h3>
+
+            <div class="plans-grid">
+                <!-- Free Column (Current) -->
+                <div class="plan-card current">
+                    <span class="current-badge">Current plan</span>
+                    <div class="plan-card-header">
+                        <h3>Verified Free</h3>
+                        <p class="plan-price">$0/month</p>
+                    </div>
+                    <ul class="plan-feature-list">
+                        <li>Instant payouts access</li>
+                        <li>Compliance requirements met</li>
+                    </ul>
+                </div>
+
+                <!-- Paid Column -->
+                <div class="plan-card">
+                    <div class="plan-card-header">
+                        <h3>Verified Paid</h3>
+                        <p class="plan-price">$10/month</p>
+                    </div>
+                    <ul class="plan-feature-list">
+                        <li>Everything in Free</li>
+                        <li>Show badge at checkout</li>
+                        <li>Add badge to your profile</li>
+                        <li>Personalized monitoring</li>
+                        <li>Proactive outreach</li>
+                        <li>Extended timelines</li>
+                    </ul>
+                    <div class="plan-cta">
+                        <a href="exploration-b-paid.html" class="btn btn-primary" style="width: 100%; justify-content: center;">Upgrade to Paid</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Current Benefits Detail -->
+            <h3 class="section-title">Your active benefits</h3>
+            <p class="section-subtitle">Included with Verified Free</p>
+            <div class="benefit-list">
+                <div class="benefit-item">
+                    <div class="benefit-icon">⚡</div>
+                    <div class="benefit-text">
+                        <h4>Instant payouts</h4>
+                        <p>Get your funds when you need them. Access Instant payouts.</p>
+                    </div>
+                    <span class="benefit-status status-active">Active</span>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">📋</div>
+                    <div class="benefit-text">
+                        <h4>Compliance requirements met</h4>
+                        <p>Your compliance requirements are complete, so you can focus on growth.</p>
+                    </div>
+                    <span class="benefit-status status-active">Active</span>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
